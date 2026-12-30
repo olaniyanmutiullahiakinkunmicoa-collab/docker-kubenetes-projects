@@ -1,0 +1,17 @@
+services:
+
+    ubuntu01:
+        image: ubuntu
+        command: sleep 3600
+
+    ubuntu02:
+        image: ubuntu
+        command: sleep 3600
+
+
+
+
+
+
+
+

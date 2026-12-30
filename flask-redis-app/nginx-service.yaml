@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: nginx-service
+  namespace: testing
+spec:
+  type: ClusterIP
+  selector:
+    app: nginx-testing
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 80

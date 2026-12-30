@@ -1,0 +1,7 @@
+replicaCount: 2
+
+service:
+  type: NodePort
+  ports:
+    http: 80
+    https: 443

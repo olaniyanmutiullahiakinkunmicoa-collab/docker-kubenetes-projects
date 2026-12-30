@@ -1,0 +1,31 @@
+      
+services:
+  web:
+    build:
+      context: .
+      pull: false
+    ports:
+      - "5000:5000"
+    environment:
+      REDIS_HOST: ${REDIS_HOST}
+      REDIS_PORT: ${REDIS_PORT}
+    depends_on:
+      - redis
+
+  redis:
+    image: redis:latest
+    pull_policy: never
+    volumes:
+      - redis-data:/data
+
+volumes:
+  redis-data:
+
+
+
+
+
+
+
+  
+
